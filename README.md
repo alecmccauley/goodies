@@ -7,13 +7,18 @@
 
 # Goodies
 
-Reusable tools and agent skills from [McCauley Studios](https://mccauley.io), shared from our day-to-day software work.
+Reusable tools, prompts and agent skills from [McCauley Studios](https://mccauley.io), shared from our day-to-day software work.
 
 ## Table of contents
 
 | Goodie | What it does | Start here |
 | --- | --- | --- |
 | **Process video** | Turns a recording into a captioned vertical video, removes pauses, optionally blurs emails and selected URLs, and optionally delivers full videos and Shorts through S3 + Hookdeck. | [Setup and usage](skills/process-video/README.md) · [Agent skill](skills/process-video/SKILL.md) |
+| **Docked keyboard composer** | A reusable prompt for shared keyboard handling, docked message composers and consistent mobile forms. | [Copy the prompt](prompts/docked-keyboard-composer.md) |
+
+## Use a prompt
+
+Copy the [docked keyboard composer prompt](prompts/docked-keyboard-composer.md) into your coding agent while working in your mobile app repository. It starts with an inventory and a plan for your review, then covers implementation and device checks.
 
 ## Video quick start
 
