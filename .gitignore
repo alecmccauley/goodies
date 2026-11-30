@@ -1,0 +1,43 @@
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+!*.env.example
+*.local.json
+*.local.*
+.aws/
+.config/
+# Recordings, transcripts, OCR, renders and logs
+input/
+output/
+fixtures/
+*.work/
+*.handoff/
+*.privacy/
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.m4v
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.jsonl
+*.log
+# Dependencies and build caches
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.remotion/
+dist/
+coverage/
+.DS_Store

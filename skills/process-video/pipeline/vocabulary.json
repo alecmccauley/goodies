@@ -1,0 +1,59 @@
+{
+  "terms": [
+    "Strapi",
+    "CI/CD",
+    "Claude Code",
+    "Claude Design",
+    "Claude",
+    "Next.js",
+    "Lightsail",
+    "1Password",
+    "Hookdeck",
+    "Cloudflare",
+    "CloudFormation",
+    "Resend email service",
+    "pnpm monorepos",
+    "Mergify",
+    "OpenTofu",
+    "Tailscale",
+    "Linear",
+    "Codex",
+    "Vercel"
+  ],
+  "corrections": {
+    "Strappy": "Strapi",
+    "Cloud Code": "Claude Code",
+    "Cloud Design": "Claude Design",
+    "CLAWD Code": "Claude Code",
+    "CLAWD Design": "Claude Design",
+    "Cloud AI": "Claude AI",
+    "CLAWD AI": "Claude AI",
+    "AI assistant Cloud": "AI assistant Claude",
+    "AI assistant CLAWD": "AI assistant Claude",
+    "ask Cloud": "ask Claude",
+    "ask CLAWD": "ask Claude",
+    "Next js": "Next.js",
+    "Nextjs": "Next.js",
+    "One password": "1Password",
+    "Onepassword": "1Password",
+    "cloud formation": "CloudFormation",
+    "CICD": "CI/CD",
+    "CI-CD": "CI/CD",
+    "CI CD": "CI/CD",
+    "CI / CD": "CI/CD",
+    "CI/ CD": "CI/CD",
+    "CI /CD": "CI/CD",
+    "recent email service": "Resend email service",
+    "email service recent": "email service Resend",
+    "email service resend": "email service Resend",
+    "using recent for email": "using Resend for email",
+    "using resend for email": "using Resend for email",
+    "p m p m auto repos": {
+      "replacement": "pnpm monorepos",
+      "sourceWords": [
+        4,
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Process video"
+  short_description: "Caption and edit videos with your own branding"
+  default_prompt: "Use $process-video to turn my recording into a captioned video with my brand colours."

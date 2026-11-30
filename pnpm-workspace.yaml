@@ -1,0 +1,4 @@
+packages:
+  - "skills/*/pipeline"
+onlyBuiltDependencies:
+  - esbuild

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "standard",
+  "captions": { "topPercent": 20 },
+  "branding": {
+    "textColor": "#FFFFFF",
+    "backgroundColor": "#171717",
+    "highlightColor": "#52525B",
+    "fontFamily": "\"Public Sans\", sans-serif",
+    "fontSize": 64,
+    "fontWeight": 600,
+    "paddingX": 24,
+    "paddingY": 16,
+    "borderRadius": 12
+  },
+  "speech": { "pauseThreshold": 0.75, "prePadding": 0.15, "postPadding": 0.2 },
+  "render": {
+    "concurrency": 2,
+    "macHardwareAcceleration": "required",
+    "macGraphics": "angle",
+    "videoBitrate": "8M"
+  },
+  "privacy": { "samplingFps": 2, "emails": "automatic", "urls": "manual" },
+  "vocabularyFile": "../vocabulary.json"
+}

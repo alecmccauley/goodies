@@ -1,0 +1,8 @@
+{
+  "bucket": "replace-with-final-video-bucket",
+  "region": "us-east-1",
+  "prefix": "bts",
+  "expectedBucketOwner": "123456789012",
+  "profile": "replace-with-aws-profile",
+  "recipientBot": "publisher"
+}
