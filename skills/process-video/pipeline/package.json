@@ -40,5 +40,10 @@
     "onlyBuiltDependencies": [
       "esbuild"
     ]
-  }
+  },
+  "author": {
+    "name": "McCauley Studios",
+    "url": "https://mccauley.io"
+  },
+  "homepage": "https://mccauley.io"
 }

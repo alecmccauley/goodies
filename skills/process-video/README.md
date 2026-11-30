@@ -1,5 +1,7 @@
 # Process video
 
+Built by [McCauley Studios](https://mccauley.io), shared through [Goodies](https://github.com/alecmccauley/goodies).
+
 Turn a recording into a vertical video with word-highlighted captions, shorter pauses and your own visual style. An optional local scan blurs detected email addresses and URLs you choose. An optional handoff uploads finished videos and transcripts for a publishing agent.
 
 This is a self-contained skill and CLI. It does not require a company account, 1Password, Docker or a publishing service to edit a video.

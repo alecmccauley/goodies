@@ -1,6 +1,13 @@
+<a href="https://mccauley.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/mccauley-studios-wordmark-dark.png">
+    <img src="assets/brand/mccauley-studios-wordmark-light.png" alt="McCauley Studios" width="240">
+  </picture>
+</a>
+
 # Goodies
 
-Reusable tools and agent skills from [Alec McCauley](https://github.com/alecmccauley).
+Reusable tools and agent skills from [McCauley Studios](https://mccauley.io), shared from our day-to-day software work.
 
 ## Table of contents
 
@@ -62,3 +69,7 @@ pnpm check
 ```
 
 This repository's original code is [MIT licensed](LICENSE). **Remotion has its own license and may require a paid Company License**; the repository license does not change dependency terms. See [third-party notices](THIRD_PARTY_NOTICES.md). The OpenAI transcription service is separately billed.
+
+---
+
+For help building software or automating a workflow, [get in touch with McCauley Studios](https://mccauley.io).

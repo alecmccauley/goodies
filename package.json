@@ -15,5 +15,10 @@
     "test": "pnpm --dir skills/process-video/pipeline test",
     "typecheck": "pnpm --dir skills/process-video/pipeline typecheck",
     "check": "pnpm --dir skills/process-video/pipeline check"
-  }
+  },
+  "author": {
+    "name": "McCauley Studios",
+    "url": "https://mccauley.io"
+  },
+  "homepage": "https://mccauley.io"
 }
