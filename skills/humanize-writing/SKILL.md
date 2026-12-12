@@ -24,7 +24,7 @@ The fix is to restore the decisions a writer makes: what this reader needs, whic
 - **Respect the genre.** Legal and technical writing repeats terms on purpose, uses the passive where the actor doesn't matter and keeps hedges that carry real uncertainty. Reference docs need headings. Leave these alone.
 - **Keep the meaning.** Preserve facts, scope words ("most", "usually", "in this sample"), technical terms and the author's stance. A tighter sentence that claims more than the original is a wrong edit.
 - **One careful pass, then check.** Repeated "make it sound more human" passes compound model habits: precise terms drift into generic synonyms and arguments collapse into templates. Revise once with the steps below, verify, and stop.
-- **House voice wins.** Where a voice guide applies (a house voice guide such as [mccauley-studios-voice](../mccauley-studios-voice/SKILL.md), the project's style guide or the author's own samples), follow it for voice, spelling and register. This skill removes patterns and fixes structure inside that voice.
+- **House voice wins.** Where a voice guide applies (a house voice guide such as [product-voice](../product-voice/SKILL.md), the project's style guide or the author's own samples), follow it for voice, spelling and register. This skill removes patterns and fixes structure inside that voice.
 
 ## Drafting
 
