@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize writing"
+  short_description: "Edit prose so it reads as written by a person"
+  default_prompt: "Use $humanize-writing to edit this text so it reads as written by a person, without inventing anything."
