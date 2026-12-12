@@ -1,15 +1,15 @@
 ---
-name: mccauley-studios-voice
-description: "Write or edit product and interface copy in the McCauley Studios voice: site and app text, UI labels and errors, project updates, proposals and emails."
+name: product-voice
+description: "Write or edit product and interface copy in the product voice: site and app text, UI labels and errors, project updates, proposals and emails."
 ---
 
-# McCauley Studios voice
+# Product voice
 
 **Inputs:** the copy to write or edit, its audience and channel, and the facts the task supplies.
 
-**Outputs:** copy in the studio's voice that passes the publishing test below, with any unsourced claim or placeholder named.
+**Outputs:** copy in the product voice that passes the publishing test below, with any unsourced claim or placeholder named.
 
-This is the McCauley Studios voice guide, published for reuse on product, interface and client copy. When you write for another product or client, keep its rules and swap in that product's own voice where it has one. For prose that reads as generated, pair it with [humanize-writing](../humanize-writing/SKILL.md). Never state prices, terms or client details unless the task supplies them.
+This is the product voice guide, published for reuse on product, interface and client copy. When you write for another product or client, keep its rules and swap in that product's own voice where it has one. For prose that reads as generated, pair it with [humanize-writing](../humanize-writing/SKILL.md). Never state prices, terms or client details unless the task supplies them.
 
 ## The voice
 

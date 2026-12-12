@@ -1,4 +1,0 @@
-interface:
-  display_name: "McCauley Studios voice"
-  short_description: "Write product and interface copy in a plain, specific voice"
-  default_prompt: "Use $mccauley-studios-voice to review the product and interface copy in this project."
