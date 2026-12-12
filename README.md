@@ -17,6 +17,7 @@ Reusable tools, prompts and agent skills from [McCauley Studios](https://mccaule
 | **Docked keyboard composer** | A reusable prompt for shared keyboard handling, docked message composers and consistent mobile forms. | [Copy the prompt](prompts/docked-keyboard-composer.md) |
 | **Humanize writing** | An agent skill that reviews and revises prose so it reads as written by a person: removes AI-writing patterns, restores specifics and checks facts, with a pattern catalogue, format notes and a standard-library scanner. | [Agent skill](skills/humanize-writing/SKILL.md) |
 | **Product voice** | An agent skill for product and interface writing: our voice, sentence case, outcome-naming labels, blame-free errors, honest numbers and a publishing test for updates and proposals. | [Agent skill](skills/product-voice/SKILL.md) |
+| **Expo mobile app** | An agent skill and reference set for building, reviewing and releasing Expo React Native apps to one standard: pinned stack, role-based tokens, keyboard and text entry, navigation, auth, push, deep links, OTA and the runtime fingerprint, EAS builds, TestFlight, keyless Play uploads and on-demand simulator testing. | [Agent skill](skills/expo-mobile-app/SKILL.md) · [Standard](skills/expo-mobile-app/references/standard.md) |
 
 ## Use a prompt
 
@@ -58,7 +59,7 @@ Run this from the `goodies` checkout. If that destination already exists, choose
 
 > Use $process-video to edit /absolute/path/recording.mov. Remove pauses and use my brand colours.
 
-Other skill-capable agents can use the same `SKILL.md`. The `humanize-writing` and `product-voice` folders install the same way; link each folder by its own name. Keep the **entire** `skills/process-video` directory: its pipeline and references are part of the skill. [Standalone installation](skills/process-video/README.md#install-as-a-skill) also works without the rest of this repository.
+Other skill-capable agents can use the same `SKILL.md`. The `humanize-writing`, `product-voice` and `expo-mobile-app` folders install the same way; link each folder by its own name. Keep the **entire** `skills/process-video` directory: its pipeline and references are part of the skill. [Standalone installation](skills/process-video/README.md#install-as-a-skill) also works without the rest of this repository.
 
 ## Customization and data
 
