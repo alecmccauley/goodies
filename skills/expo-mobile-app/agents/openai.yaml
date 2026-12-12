@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo mobile app"
+  short_description: "Build, review and release Expo apps to one pinned standard"
+  default_prompt: "Use $expo-mobile-app to review this Expo app against the standard and list what needs to change."
