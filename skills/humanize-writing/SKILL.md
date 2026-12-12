@@ -43,7 +43,7 @@ Work in this order. Facts come first because polishing an invented fact makes it
 
 ### 1. Situation
 
-Name the audience, the format and the purpose. Read [formats](references/formats.md) for the one at hand: email, chat, PR description, docs, status update, proposal, essay, social post or personal writing.
+Name the audience, the format and the purpose. Read [formats](references/formats.md) for the one at hand: email, chat, PR description, docs, UI and product copy, status update, proposal, essay, social post or personal writing.
 
 ### 2. Facts
 

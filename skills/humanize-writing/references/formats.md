@@ -46,6 +46,16 @@ Where each format leaks and what to do about it. Read the section for the piece 
 
 **Do:** state the problem in terms the reader recognises, recommend a checkable first result and describe the actual scope. Every number, client name and outcome must come from the task's material. Where a house voice guide or project style guide applies, it governs tone and wording.
 
+## Product UI & microcopy
+
+**Leaks:** marketing headlines where a screen title belongs ("Empower your workflow", "Supercharge your productivity"), generic button labels ("Submit", "Get started", "Learn more", "Click here"), Title Case on headings and buttons, errors that blame the user or hide the cause ("Invalid input.", "Oops! Something went wrong.", "You entered an invalid email."), helper text that repeats its label ("Email: enter your email address"), empty states filled with hype ("Nothing here yet! Your journey starts now."), and exclamation marks or emoji on routine confirmations.
+
+**Do:** use sentence case for headings, buttons, tabs and labels. Name the outcome on actions ("Save changes", "Approve the scope", "Send invoice"). Write errors in the present tense, blame-free, and say what to do next ("This address looks incomplete. Add the street and postal code."). Helper text adds something the label does not, such as a format, a limit or why the field is asked for. An empty state says what will appear there and offers the first action. Placeholder and sample data must be obviously fictional and must not invent customers, metrics or testimonials. Follow [mccauley-studios-voice](../../mccauley-studios-voice/SKILL.md) or the project's own voice guide for tone and wording. `scan_prose.py` looks for patterns across paragraphs, so it misses most problems in short UI strings; review labels, errors and empty states by reading each screen.
+
+> Before: "Unlock seamless team collaboration!" / [Get Started] / "Invalid input." / "No data available. Start your journey today!"
+>
+> After: "Shared projects" / [Create project] / "Enter an email address, like name@example.com." / "No projects yet. Create one to invite your team."
+
 ## Blog posts and essays
 
 **Leaks:** throat-clearing introductions, tacked-on conclusions, numbered sections of equal length, "In this article, we'll explore", a moral at the end.
