@@ -15,6 +15,8 @@ Reusable tools, prompts and agent skills from [McCauley Studios](https://mccaule
 | --- | --- | --- |
 | **Process video** | Turns a recording into a captioned vertical video, removes pauses, optionally blurs emails and selected URLs, and optionally delivers full videos and Shorts through S3 + Hookdeck. | [Setup and usage](skills/process-video/README.md) · [Agent skill](skills/process-video/SKILL.md) |
 | **Docked keyboard composer** | A reusable prompt for shared keyboard handling, docked message composers and consistent mobile forms. | [Copy the prompt](prompts/docked-keyboard-composer.md) |
+| **Humanize writing** | An agent skill that reviews and revises prose so it reads as written by a person: removes AI-writing patterns, restores specifics and checks facts, with a pattern catalogue, format notes and a standard-library scanner. | [Agent skill](skills/humanize-writing/SKILL.md) |
+| **McCauley Studios voice** | An agent skill for product and interface writing: our voice, sentence case, outcome-naming labels, blame-free errors, honest numbers and a publishing test for updates and proposals. | [Agent skill](skills/mccauley-studios-voice/SKILL.md) |
 
 ## Use a prompt
 
@@ -56,7 +58,7 @@ Run this from the `goodies` checkout. If that destination already exists, choose
 
 > Use $process-video to edit /absolute/path/recording.mov. Remove pauses and use my brand colours.
 
-Other skill-capable agents can use the same `SKILL.md`. Keep the **entire** `skills/process-video` directory: its pipeline and references are part of the skill. [Standalone installation](skills/process-video/README.md#install-as-a-skill) also works without the rest of this repository.
+Other skill-capable agents can use the same `SKILL.md`. The `humanize-writing` and `mccauley-studios-voice` folders install the same way; link each folder by its own name. Keep the **entire** `skills/process-video` directory: its pipeline and references are part of the skill. [Standalone installation](skills/process-video/README.md#install-as-a-skill) also works without the rest of this repository.
 
 ## Customization and data
 
